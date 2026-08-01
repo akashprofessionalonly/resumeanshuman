@@ -1,0 +1,923 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Anshuman Sachan | Professional Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&amp;family=Montserrat:wght@600;700;800&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#081425",
+                    "primary-container": "#0f1115",
+                    "surface-bright": "#2f3a4c",
+                    "surface-container-high": "#1f2a3c",
+                    "secondary": "#7bd0ff",
+                    "tertiary-container": "#031222",
+                    "on-primary-fixed": "#1a1c20",
+                    "on-secondary-container": "#00374d",
+                    "surface-container-lowest": "#040e1f",
+                    "surface-container-low": "#111c2d",
+                    "on-secondary": "#00354a",
+                    "secondary-fixed-dim": "#7bd0ff",
+                    "on-tertiary-fixed": "#0d1c2d",
+                    "primary-fixed": "#e2e2e8",
+                    "tertiary-fixed": "#d4e4fa",
+                    "background": "#081425",
+                    "surface-dim": "#081425",
+                    "outline": "#909095",
+                    "secondary-fixed": "#c4e7ff",
+                    "primary-fixed-dim": "#c6c6cc",
+                    "inverse-surface": "#d8e3fb",
+                    "inverse-on-surface": "#263143",
+                    "on-error-container": "#ffdad6",
+                    "on-secondary-fixed-variant": "#004c69",
+                    "on-surface-variant": "#c6c6cb",
+                    "on-primary": "#2f3035",
+                    "on-primary-container": "#7b7c82",
+                    "on-surface": "#d8e3fb",
+                    "surface-container": "#152031",
+                    "on-error": "#690005",
+                    "on-secondary-fixed": "#001e2c",
+                    "on-tertiary": "#233143",
+                    "surface-tint": "#c6c6cc",
+                    "on-tertiary-container": "#6f7e92",
+                    "on-tertiary-fixed-variant": "#39485a",
+                    "error": "#ffb4ab",
+                    "primary": "#c6c6cc",
+                    "on-primary-fixed-variant": "#45474b",
+                    "surface-container-highest": "#2a3548",
+                    "tertiary": "#b9c8de",
+                    "on-background": "#d8e3fb",
+                    "error-container": "#93000a",
+                    "outline-variant": "#45474b",
+                    "tertiary-fixed-dim": "#b9c8de",
+                    "inverse-primary": "#5d5e63",
+                    "surface-variant": "#2a3548",
+                    "secondary-container": "#00a6e0"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "spacing": {
+                    "section-gap": "120px",
+                    "gutter": "24px",
+                    "base": "8px",
+                    "margin-desktop": "80px",
+                    "margin-mobile": "20px",
+                    "container-max": "1100px"
+            },
+            "fontFamily": {
+                    "body-lg": ["Hanken Grotesk"],
+                    "display-lg": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "label-md": ["JetBrains Mono"],
+                    "body-md": ["Hanken Grotesk"],
+                    "headline-lg-mobile": ["Montserrat"],
+                    "headline-lg": ["Montserrat"]
+            },
+            "fontSize": {
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "display-lg": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-md": ["20px", {"lineHeight": "1.4", "letterSpacing": "0.05em", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "1.0", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-lg-mobile": ["24px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body {
+            background-color: #081425;
+            color: #d8e3fb;
+            scroll-behavior: smooth;
+        }
+        .bento-card {
+            background: #111c2d;
+            border: 1px solid #334155;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .bento-card:hover {
+            border-color: #38BDF8;
+            box-shadow: 0 0 20px rgba(56, 189, 248, 0.1);
+        }
+        .skill-pill {
+            background: #1e2a3c;
+            border: 1px solid #334155;
+            transition: all 0.2s ease;
+        }
+        .skill-pill:hover {
+            color: #7bd0ff;
+            border-color: #7bd0ff;
+        }
+        .glass-header {
+            backdrop-filter: blur(12px);
+        }
+        .accent-gradient {
+            background: linear-gradient(90deg, #7bd0ff 0%, #38BDF8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* ── Custom Cursor ── */
+        * { cursor: none !important; }
+
+        #cursor-dot {
+            position: fixed;
+            top: 0; left: 0;
+            width: 8px; height: 8px;
+            background: #7bd0ff;
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9999;
+            transform: translate(-50%, -50%);
+            transition: width 0.2s, height 0.2s, background 0.2s;
+            box-shadow: 0 0 8px #7bd0ff, 0 0 16px rgba(123,208,255,0.5);
+        }
+
+        #cursor-ring {
+            position: fixed;
+            top: 0; left: 0;
+            width: 36px; height: 36px;
+            border: 1.5px solid rgba(123,208,255,0.6);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 9998;
+            transform: translate(-50%, -50%);
+            transition: width 0.35s cubic-bezier(0.25,0.46,0.45,0.94),
+                        height 0.35s cubic-bezier(0.25,0.46,0.45,0.94),
+                        border-color 0.35s,
+                        opacity 0.35s;
+        }
+
+        /* Cursor expand on hoverable elements */
+        a:hover ~ #cursor-ring,
+        button:hover ~ #cursor-ring {
+            width: 56px; height: 56px;
+        }
+
+        body.cursor-hover #cursor-dot {
+            width: 12px; height: 12px;
+            background: #38BDF8;
+            box-shadow: 0 0 14px #38BDF8, 0 0 28px rgba(56,189,248,0.6);
+        }
+
+        body.cursor-hover #cursor-ring {
+            width: 56px; height: 56px;
+            border-color: rgba(56,189,248,0.8);
+        }
+
+        /* ── Enhanced Hover Effects ── */
+
+        /* Nav links — animated underline */
+        nav a:not(.bg-secondary) {
+            position: relative;
+            padding-bottom: 2px;
+        }
+        nav a:not(.bg-secondary)::after {
+            content: '';
+            position: absolute;
+            bottom: 0; left: 0;
+            width: 0; height: 1.5px;
+            background: #7bd0ff;
+            transition: width 0.3s ease;
+        }
+        nav a:not(.bg-secondary):hover::after { width: 100%; }
+
+        /* Download CV button shine sweep */
+        nav a.bg-secondary {
+            position: relative;
+            overflow: hidden;
+        }
+        nav a.bg-secondary::before {
+            content: '';
+            position: absolute;
+            top: 0; left: -75%;
+            width: 50%; height: 100%;
+            background: linear-gradient(120deg, transparent, rgba(255,255,255,0.25), transparent);
+            transform: skewX(-20deg);
+            transition: left 0.5s ease;
+        }
+        nav a.bg-secondary:hover::before { left: 130%; }
+
+        /* Bento card — tilt + deeper glow */
+        .bento-card {
+            will-change: transform;
+        }
+        .bento-card:hover {
+            border-color: #38BDF8;
+            box-shadow: 0 0 30px rgba(56,189,248,0.18), 0 8px 32px rgba(0,0,0,0.4);
+            transform: translateY(-4px) scale(1.01);
+        }
+
+        /* Skill pills — pop + glow */
+        .skill-pill:hover {
+            color: #7bd0ff;
+            border-color: #7bd0ff;
+            background: rgba(123,208,255,0.08);
+            box-shadow: 0 0 10px rgba(123,208,255,0.25);
+            transform: translateY(-2px);
+        }
+
+        /* Hero CTA buttons */
+        .hero-btn-primary {
+            position: relative;
+            overflow: hidden;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .hero-btn-primary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 24px rgba(123,208,255,0.35);
+        }
+        .hero-btn-secondary {
+            transition: background 0.25s ease, transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .hero-btn-secondary:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+        }
+
+        /* Contact link buttons */
+        .contact-btn {
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .contact-btn:hover {
+            transform: translateY(-3px) scale(1.03);
+            box-shadow: 0 8px 24px rgba(123,208,255,0.25);
+        }
+
+        /* Footer social links */
+        footer span.font-label-md {
+            transition: color 0.2s ease;
+        }
+        footer span.font-label-md:hover {
+            color: #7bd0ff;
+        }
+
+        /* Section heading underline bar grow */
+        .section-bar {
+            transition: width 0.4s ease;
+        }
+        .section-bar:hover { width: 64px; }
+
+        /* ── Hero Avatar ── */
+        .hero-avatar-ring {
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            padding: 3px;
+            background: linear-gradient(135deg, #7bd0ff, #38BDF8, #7bd0ff);
+            box-shadow: 0 0 24px rgba(123,208,255,0.3);
+            flex-shrink: 0;
+            cursor: pointer !important;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+        .hero-avatar-ring:hover {
+            transform: scale(1.06);
+            box-shadow: 0 0 36px rgba(123,208,255,0.55);
+        }
+        .hero-avatar-img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+            object-position: top;
+            border: 3px solid #081425;
+            display: block;
+        }
+
+        /* ── Image Lightbox Modal ── */
+        #img-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(8,20,37,0.95);
+            backdrop-filter: blur(20px);
+            z-index: 99999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            animation: fadeIn 0.3s ease;
+        }
+        #img-modal.active { display: flex; }
+        #img-modal img {
+            max-width: 88vw;
+            max-height: 88vh;
+            border-radius: 16px;
+            box-shadow: 0 24px 80px rgba(0,0,0,0.7), 0 0 60px rgba(123,208,255,0.15);
+            border: 1px solid rgba(123,208,255,0.25);
+            object-fit: contain;
+            animation: zoomIn 0.3s cubic-bezier(0.34,1.56,0.64,1);
+        }
+        @keyframes zoomIn {
+            from { transform: scale(0.85); opacity: 0; }
+            to   { transform: scale(1);    opacity: 1; }
+        }
+        #img-modal-close {
+            position: absolute;
+            top: 28px;
+            right: 28px;
+            width: 48px;
+            height: 48px;
+            background: rgba(8,20,37,0.9);
+            border: 1px solid rgba(123,208,255,0.4);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+        #img-modal-close:hover {
+            background: rgba(123,208,255,0.2);
+            border-color: #7bd0ff;
+            transform: rotate(90deg) scale(1.1);
+        }
+        #img-modal-close .material-symbols-outlined {
+            color: #7bd0ff;
+            font-size: 28px;
+        }
+
+        /* ── Video Fullscreen Button ── */
+        .video-expand-btn {
+            position: absolute;
+            top: 12px;
+            right: 12px;
+            width: 40px;
+            height: 40px;
+            background: rgba(8,20,37,0.85);
+            backdrop-filter: blur(8px);
+            border: 1px solid rgba(123,208,255,0.3);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: opacity 0.3s ease, transform 0.2s ease, background 0.2s ease;
+            z-index: 10;
+        }
+        .bento-card:hover .video-expand-btn {
+            opacity: 1;
+        }
+        .video-expand-btn:hover {
+            background: rgba(123,208,255,0.15);
+            border-color: #7bd0ff;
+            transform: scale(1.1);
+        }
+        .video-expand-btn .material-symbols-outlined {
+            color: #7bd0ff;
+            font-size: 24px;
+        }
+
+        /* ── Video Lightbox Modal ── */
+        #video-modal {
+            position: fixed;
+            inset: 0;
+            background: rgba(8,20,37,0.95);
+            backdrop-filter: blur(16px);
+            z-index: 9999;
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            animation: fadeIn 0.3s ease;
+        }
+        #video-modal.active {
+            display: flex;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        #video-modal video {
+            max-width: 90vw;
+            max-height: 85vh;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.6), 0 0 40px rgba(123,208,255,0.15);
+            border: 1px solid rgba(123,208,255,0.2);
+        }
+        #video-modal-close {
+            position: absolute;
+            top: 30px;
+            right: 30px;
+            width: 48px;
+            height: 48px;
+            background: rgba(8,20,37,0.9);
+            border: 1px solid rgba(123,208,255,0.4);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.2s ease;
+        }
+        #video-modal-close:hover {
+            background: rgba(123,208,255,0.2);
+            border-color: #7bd0ff;
+            transform: rotate(90deg) scale(1.1);
+        }
+        #video-modal-close .material-symbols-outlined {
+            color: #7bd0ff;
+            font-size: 28px;
+        }
+    </style>
+</head>
+<body class="font-body-md text-on-surface">
+<!-- Custom Cursor -->
+<div id="cursor-dot"></div>
+<div id="cursor-ring"></div>
+
+<!-- Video Lightbox Modal -->
+<div id="video-modal">
+    <button id="video-modal-close" title="Close">
+        <span class="material-symbols-outlined">close</span>
+    </button>
+    <video id="modal-video" controls autoplay muted loop playsinline></video>
+</div>
+
+<!-- Image Lightbox Modal -->
+<div id="img-modal">
+    <button id="img-modal-close" title="Close">
+        <span class="material-symbols-outlined">close</span>
+    </button>
+    <img id="modal-img" src="" alt="Anshuman Sachan" />
+</div>
+<!-- Top Navigation Bar -->
+<nav class="fixed top-0 w-full bg-surface/80 glass-header z-50 border-b border-outline-variant">
+<div class="flex justify-between items-center px-6 md:px-margin-desktop py-4 max-w-container-max mx-auto">
+<div class="font-display-lg text-headline-md font-bold text-on-surface">
+                Anshuman<span class="text-secondary">Sachan</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-headline-md text-on-surface-variant hover:text-secondary transition-all" href="#experience">Experience</a>
+<a class="font-headline-md text-on-surface-variant hover:text-secondary transition-all" href="#skills">Skills</a>
+<a class="font-headline-md text-on-surface-variant hover:text-secondary transition-all" href="#education">Education</a>
+<a class="font-headline-md text-on-surface-variant hover:text-secondary transition-all" href="#work">Work</a>
+<a class="font-headline-md text-on-surface-variant hover:text-secondary transition-all" href="#contact">Contact</a>
+<a class="bg-secondary text-on-secondary-container px-6 py-2 font-headline-md rounded-lg active:scale-95 transition-transform" href="cv.html" target="_blank">Download CV</a>
+</div>
+<!-- Mobile Menu Toggle -->
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</nav>
+<main class="pt-24">
+<!-- Hero Section -->
+<section class="min-h-[80vh] flex flex-col justify-center px-6 md:px-margin-desktop max-w-container-max mx-auto mb-section-gap relative overflow-hidden">
+<div class="absolute -top-24 -right-24 w-96 h-96 bg-secondary/10 blur-[120px] rounded-full"></div>
+<div class="absolute -bottom-24 -left-24 w-96 h-96 bg-secondary/5 blur-[120px] rounded-full"></div>
+<div class="flex flex-col md:flex-row items-center md:items-start gap-12 relative z-10">
+
+    <!-- Profile Photo -->
+    <div class="flex-shrink-0 flex flex-col items-center gap-4">
+        <div class="hero-avatar-ring">
+            <img
+                src="ChatGPT Image Aug 1, 2026, 11_53_08 AM.png"
+                alt="Anshuman Sachan"
+                class="hero-avatar-img"
+            />
+        </div>
+        <div class="inline-block py-1 px-3 border border-secondary/30 rounded-full bg-secondary/5">
+            <span class="font-label-md text-secondary uppercase tracking-widest">Available for New Roles</span>
+        </div>
+    </div>
+
+    <!-- Text Content -->
+    <div class="max-w-3xl">
+        <h1 class="font-display-lg text-6xl md:text-8xl mb-6 tracking-tighter">
+            Crafting <span class="accent-gradient">Digital Growth</span> &amp; Strategy.
+        </h1>
+        <p class="font-body-lg text-on-surface-variant mb-10 leading-relaxed max-w-2xl">
+            Second-year BBA student at PSIT Kanpur with hands-on experience running an e-commerce dropshipping business. Have knowledge about Meta Ads, sales funnels, and performance marketing.
+        </p>
+        <div class="flex flex-wrap gap-4">
+            <a class="bg-secondary text-on-secondary px-8 py-4 font-headline-md rounded-lg flex items-center gap-2 hover:opacity-90 transition-opacity hero-btn-primary" href="#contact">
+                Get In Touch <span class="material-symbols-outlined">arrow_forward</span>
+            </a>
+            <a class="border border-outline-variant px-8 py-4 font-headline-md rounded-lg hover:bg-surface-container-low transition-colors hero-btn-secondary" href="#experience">
+                View Journey
+            </a>
+        </div>
+    </div>
+
+</div>
+</section>
+<!-- Experience Section (Bento Grid Style) -->
+<section class="px-6 md:px-margin-desktop max-w-container-max mx-auto mb-section-gap" id="experience">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+<div>
+<h2 class="font-display-lg text-headline-lg mb-2">Professional Journey</h2>
+<div class="h-1 w-24 bg-secondary section-bar"></div>
+</div>
+<span class="font-label-md text-on-surface-variant">2020 — PRESENT</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Main Experience Card -->
+<div class="md:col-span-8 bento-card p-8 md:p-12 rounded-xl flex flex-col justify-between">
+<div>
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-8">
+<div>
+<h3 class="font-display-lg text-headline-lg text-on-surface">Founder &amp; Operator</h3>
+<p class="font-headline-md text-secondary">Independent Dropshipping Business</p>
+</div>
+<span class="mt-4 md:mt-0 font-label-md text-on-surface-variant px-3 py-1 border border-outline-variant rounded-full">Self-employed | 2020 – 2021</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+<div class="space-y-4">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary">storefront</span>
+<p class="font-body-md text-on-surface-variant">Built and launched e-commerce stores from the ground up, handling end-to-end full-stack development.</p>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary">ads_click</span>
+<p class="font-body-md text-on-surface-variant">Planned and ran Meta (Facebook/Instagram) campaigns to drive consistent traffic and sales.</p>
+</div>
+</div>
+<div class="space-y-4">
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary">analytics</span>
+<p class="font-body-md text-on-surface-variant">Tracked and analyzed ROI and ROAS to optimize ad spend and improve profitability cycles.</p>
+</div>
+<div class="flex gap-4">
+<span class="material-symbols-outlined text-secondary">cycle</span>
+<p class="font-body-md text-on-surface-variant">Managed complete sales cycle from product research to order fulfillment coordination.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Metrics/Highlight Card -->
+<div class="md:col-span-4 bento-card p-8 rounded-xl bg-surface-container-highest/20 flex flex-col justify-center items-center text-center">
+<div class="mb-6">
+<span class="material-symbols-outlined text-6xl text-secondary mb-4" style="font-variation-settings: 'FILL' 1;">rocket_launch</span>
+<h4 class="font-display-lg text-headline-lg">100%</h4>
+<p class="font-label-md text-on-surface-variant uppercase tracking-widest">Self-Funded Venture</p>
+</div>
+<div class="w-full h-px bg-outline-variant my-6"></div>
+<div>
+<p class="font-body-md italic text-on-surface-variant">"Seeking an entry-level Sales &amp; Marketing role to apply this practical experience in a professional setting."</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Skills Section -->
+<section class="px-6 md:px-margin-desktop max-w-container-max mx-auto mb-section-gap" id="skills">
+<h2 class="font-display-lg text-headline-lg mb-12 text-center">Technical &amp; Strategy Stack</h2>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Marketing -->
+<div class="bento-card p-8 rounded-xl">
+<div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary">campaign</span>
+</div>
+<h3 class="font-headline-md mb-4 text-on-surface">Digital Marketing</h3>
+<div class="flex flex-wrap gap-2">
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">Meta Ads</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">ROI Analysis</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">ROAS Optimization</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">Ad Manager</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">Strategy</span>
+</div>
+</div>
+<!-- Development -->
+<div class="bento-card p-8 rounded-xl">
+<div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary">code</span>
+</div>
+<h3 class="font-headline-md mb-4 text-on-surface">Development</h3>
+<div class="flex flex-wrap gap-2">
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">E-commerce Setup</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">Frontend</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">Backend</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">Shopify</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">UI/UX</span>
+</div>
+</div>
+<!-- Business Tools -->
+<div class="bento-card p-8 rounded-xl">
+<div class="w-12 h-12 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-secondary">business_center</span>
+</div>
+<h3 class="font-headline-md mb-4 text-on-surface">Operations</h3>
+<div class="flex flex-wrap gap-2">
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">MS Excel</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">PowerPoint</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">Meta Business Suite</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">Sales Funnels</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Education & Additional Info Section -->
+<section class="px-6 md:px-margin-desktop max-w-container-max mx-auto mb-section-gap grid grid-cols-1 md:grid-cols-2 gap-16" id="education">
+<div>
+<h2 class="font-display-lg text-headline-lg mb-8">Education</h2>
+<div class="relative pl-8 border-l border-outline-variant">
+<div class="absolute -left-[5px] top-0 w-2.5 h-2.5 rounded-full bg-secondary"></div>
+<h3 class="font-headline-md text-on-surface mb-1">Bachelor of Business Administration (BBA)</h3>
+<p class="font-body-md text-secondary mb-2">2nd Year Student</p>
+<p class="font-body-md text-on-surface-variant mb-4">PSIT (Pranveer Singh Institute of Technology), Kanpur</p>
+<p class="font-label-md text-on-surface-variant bg-surface-container px-3 py-1 inline-block rounded">Expected Graduation: 2027</p>
+</div>
+</div>
+<div>
+<h2 class="font-display-lg text-headline-lg mb-8">Attributes</h2>
+<div class="space-y-6">
+<div class="flex gap-4 items-start">
+<div class="p-2 rounded bg-surface-container">
+<span class="material-symbols-outlined text-secondary">psychology</span>
+</div>
+<div>
+<h4 class="font-headline-md text-on-surface">Self-Taught &amp; Practical</h4>
+<p class="font-body-md text-on-surface-variant">Practical, self-taught experience in running a real online business outside of formal coursework.</p>
+</div>
+</div>
+<div class="flex gap-4 items-start">
+<div class="p-2 rounded bg-surface-container">
+<span class="material-symbols-outlined text-secondary">groups</span>
+</div>
+<div>
+<h4 class="font-headline-md text-on-surface">Independent Manager</h4>
+<p class="font-body-md text-on-surface-variant">Comfortable working independently and managing multiple moving parts of a business simultaneously.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Contact Section -->
+<section class="px-6 md:px-margin-desktop max-w-container-max mx-auto mb-section-gap" id="contact">
+<div class="bg-secondary-container/10 p-12 md:p-20 rounded-2xl text-center border border-secondary/20 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-full opacity-5 pointer-events-none" style="background-image: radial-gradient(#7bd0ff 1px, transparent 1px); background-size: 20px 20px;"></div>
+<h2 class="font-display-lg text-4xl md:text-5xl mb-6 relative z-10">Let's build something <span class="text-secondary italic">impactful</span>.</h2>
+<p class="font-body-lg text-on-surface-variant mb-10 max-w-xl mx-auto relative z-10">
+                    Currently seeking an entry-level Sales &amp; Marketing role to leverage my entrepreneurial background and drive results for your team.
+                </p>
+<div class="flex flex-col md:flex-row justify-center gap-6 relative z-10">
+<a class="flex items-center justify-center gap-3 bg-secondary text-on-secondary-container px-8 py-4 rounded-lg font-headline-md hover:scale-105 transition-transform contact-btn" href="mailto:anshumansachan07@gmail.com">
+<span class="material-symbols-outlined">mail</span> anshumansachan07@gmail.com
+                    </a>
+<a class="flex items-center justify-center gap-3 border border-outline-variant px-8 py-4 rounded-lg font-headline-md hover:bg-surface-container-low transition-colors contact-btn" href="tel:+918840123514">
+<span class="material-symbols-outlined">call</span> +91 88401 23514
+                    </a>
+</div>
+
+</div>
+</section>
+
+<!-- My Work / Projects Section -->
+<section class="px-6 md:px-margin-desktop max-w-container-max mx-auto mb-section-gap" id="work">
+<div class="flex flex-col md:flex-row justify-between items-end mb-12 gap-4">
+<div>
+<h2 class="font-display-lg text-headline-lg mb-2">My Work</h2>
+<div class="h-1 w-24 bg-secondary section-bar"></div>
+</div>
+<span class="font-label-md text-on-surface-variant uppercase tracking-widest">Frontend Projects</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+
+<!-- Project 1 -->
+<div class="bento-card rounded-xl overflow-hidden group">
+<div class="relative overflow-hidden bg-surface-container-lowest">
+<video
+    class="w-full aspect-video object-cover transition-transform duration-500 group-hover:scale-105"
+    src="WhatsApp Video 2026-08-01 at 11.37.20 AM.mp4"
+    muted
+    loop
+    playsinline
+    preload="metadata"
+></video>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<span class="font-label-md text-secondary uppercase tracking-widest">Frontend Project</span>
+</div>
+<button class="video-expand-btn" data-src="WhatsApp Video 2026-08-01 at 11.37.20 AM.mp4" title="Maximize">
+    <span class="material-symbols-outlined">fullscreen</span>
+</button>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-on-surface mb-2">Project 01</h3>
+<p class="font-body-md text-on-surface-variant text-sm">Frontend web project showcasing UI/UX design and development skills.</p>
+<div class="flex gap-2 mt-4 flex-wrap">
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">HTML</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">CSS</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">UI/UX</span>
+</div>
+</div>
+</div>
+
+<!-- Project 2 -->
+<div class="bento-card rounded-xl overflow-hidden group">
+<div class="relative overflow-hidden bg-surface-container-lowest">
+<video
+    class="w-full aspect-video object-cover transition-transform duration-500 group-hover:scale-105"
+    src="WhatsApp Video 2026-08-01 at 11.38.15 AM.mp4"
+    muted
+    loop
+    playsinline
+    preload="metadata"
+></video>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<span class="font-label-md text-secondary uppercase tracking-widest">Frontend Project</span>
+</div>
+<button class="video-expand-btn" data-src="WhatsApp Video 2026-08-01 at 11.38.15 AM.mp4" title="Maximize">
+    <span class="material-symbols-outlined">fullscreen</span>
+</button>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-on-surface mb-2">Project 02</h3>
+<p class="font-body-md text-on-surface-variant text-sm">Frontend web project showcasing UI/UX design and development skills.</p>
+<div class="flex gap-2 mt-4 flex-wrap">
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">HTML</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">CSS</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">UI/UX</span>
+</div>
+</div>
+</div>
+
+<!-- Project 3 -->
+<div class="bento-card rounded-xl overflow-hidden group">
+<div class="relative overflow-hidden bg-surface-container-lowest">
+<video
+    class="w-full aspect-video object-cover transition-transform duration-500 group-hover:scale-105"
+    src="WhatsApp Video 2026-08-01 at 11.38.54 AM.mp4"
+    muted
+    loop
+    playsinline
+    preload="metadata"
+></video>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container-lowest/80 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+<span class="font-label-md text-secondary uppercase tracking-widest">Frontend Project</span>
+</div>
+<button class="video-expand-btn" data-src="WhatsApp Video 2026-08-01 at 11.38.54 AM.mp4" title="Maximize">
+    <span class="material-symbols-outlined">fullscreen</span>
+</button>
+</div>
+<div class="p-6">
+<h3 class="font-headline-md text-on-surface mb-2">Project 03</h3>
+<p class="font-body-md text-on-surface-variant text-sm">Frontend web project showcasing UI/UX design and development skills.</p>
+<div class="flex gap-2 mt-4 flex-wrap">
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">HTML</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">CSS</span>
+<span class="skill-pill px-3 py-1 rounded-full font-label-md">UI/UX</span>
+</div>
+</div>
+</div>
+
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-lowest py-12 border-t border-outline-variant">
+<div class="flex flex-col md:flex-row justify-between items-center px-6 md:px-margin-desktop max-w-container-max mx-auto gap-gutter">
+<div class="font-display-lg text-headline-md font-bold text-on-surface">
+                Anshuman<span class="text-secondary">Sachan</span>
+</div>
+<p class="font-body-md text-on-surface-variant text-center md:text-left">
+                © 2024 Anshuman Sachan. Built with precision in Kanpur, UP.
+            </p>
+
+</div>
+</footer>
+<script>
+        // ── Video Hover Play/Pause ──
+        document.querySelectorAll('.bento-card video').forEach(video => {
+            const card = video.closest('.bento-card');
+
+            card.addEventListener('mouseenter', () => {
+                video.play().catch(() => {}); // catch autoplay policy errors silently
+            });
+
+            card.addEventListener('mouseleave', () => {
+                video.pause();
+                video.currentTime = 0;
+            });
+        });
+
+        // ── Image Lightbox ──
+        const imgModal      = document.getElementById('img-modal');
+        const modalImg      = document.getElementById('modal-img');
+        const imgModalClose = document.getElementById('img-modal-close');
+
+        document.querySelector('.hero-avatar-ring').addEventListener('click', () => {
+            modalImg.src = "ChatGPT Image Aug 1, 2026, 11_53_08 AM.png";
+            imgModal.classList.add('active');
+            document.body.style.overflow = 'hidden';
+        });
+
+        imgModalClose.addEventListener('click', closeImgModal);
+        imgModal.addEventListener('click', e => { if (e.target === imgModal) closeImgModal(); });
+        document.addEventListener('keydown', e => { if (e.key === 'Escape') closeImgModal(); });
+
+        function closeImgModal() {
+            imgModal.classList.remove('active');
+            document.body.style.overflow = '';
+        }
+
+        // ── Video Lightbox Modal ──
+        const modal      = document.getElementById('video-modal');
+        const modalVideo = document.getElementById('modal-video');
+        const modalClose = document.getElementById('video-modal-close');
+
+        // Open modal when expand button is clicked
+        document.querySelectorAll('.video-expand-btn').forEach(btn => {
+            btn.addEventListener('click', e => {
+                e.stopPropagation(); // don't bubble to card hover
+                const src = btn.getAttribute('data-src');
+                modalVideo.src = src;
+                modalVideo.currentTime = 0;
+                modal.classList.add('active');
+                document.body.style.overflow = 'hidden';
+                modalVideo.play().catch(() => {});
+            });
+        });
+
+        // Close via X button
+        modalClose.addEventListener('click', closeModal);
+
+        // Close by clicking backdrop
+        modal.addEventListener('click', e => {
+            if (e.target === modal) closeModal();
+        });
+
+        // Close with Escape key
+        document.addEventListener('keydown', e => {
+            if (e.key === 'Escape') closeModal();
+        });
+
+        function closeModal() {
+            modal.classList.remove('active');
+            modalVideo.pause();
+            modalVideo.src = '';
+            document.body.style.overflow = '';
+        }
+
+        // ── Custom Cursor ──
+        const dot  = document.getElementById('cursor-dot');
+        const ring = document.getElementById('cursor-ring');
+
+        let mouseX = 0, mouseY = 0;
+        let ringX  = 0, ringY  = 0;
+
+        document.addEventListener('mousemove', e => {
+            mouseX = e.clientX;
+            mouseY = e.clientY;
+            dot.style.left = mouseX + 'px';
+            dot.style.top  = mouseY + 'px';
+        });
+
+        // Smooth ring follow via RAF
+        function animateRing() {
+            ringX += (mouseX - ringX) * 0.12;
+            ringY += (mouseY - ringY) * 0.12;
+            ring.style.left = ringX + 'px';
+            ring.style.top  = ringY + 'px';
+            requestAnimationFrame(animateRing);
+        }
+        animateRing();
+
+        // Expand cursor on interactive elements
+        const hoverTargets = document.querySelectorAll('a, button, .bento-card, .skill-pill');
+        hoverTargets.forEach(el => {
+            el.addEventListener('mouseenter', () => document.body.classList.add('cursor-hover'));
+            el.addEventListener('mouseleave', () => document.body.classList.remove('cursor-hover'));
+        });
+
+        // Hide cursor when it leaves the window
+        document.addEventListener('mouseleave', () => {
+            dot.style.opacity  = '0';
+            ring.style.opacity = '0';
+        });
+        document.addEventListener('mouseenter', () => {
+            dot.style.opacity  = '1';
+            ring.style.opacity = '1';
+        });
+
+        // ── Scroll Reveal ──
+        const observerOptions = { threshold: 0.1 };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+    </script>
+</body></html>
